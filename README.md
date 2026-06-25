@@ -1,33 +1,15 @@
 # Charolette Jackson
+## About me
+Software test engineer intern | CS Student 
 
-📊 **Entry-Level Data Analyst | Excel | Tableau | Databases**
+Currently learning and bulding towards full stack development 
 
-I am an aspiring data analyst with hands-on experience analyzing real-world hospitality and operational datasets. My background combines business operations, data cleaning, visualization, and database design to deliver actionable insights that support decision-making.
-
----
-
-## 🔧 Technical Skills
-- **Data Analysis:** Data cleaning, trend analysis, KPI tracking
-- **Visualization:** Tableau Public dashboards, Excel charts
-- **Tools:** Microsoft Excel (PivotTables, formulas), Tableau Public
-- **Databases:** Relational database design, table relationships, basic querying
-- **Business Systems:** Salesforce, GXP, Island, Atom
-
----
-
-## 📁 Featured Projects
-🔹 **Hospitality Booking & Cancellation Analysis**  
-End-to-end analysis using Excel, relational databases, and Tableau to uncover cancellation trends and business insights.  
-👉 [View Project](https://github.com/jacksoncharolette5-ship-it/hospitality-booking-and-cancellation-analysis)
-
-🔹 **Supporting Projects (Excel & Database Work)**  
-Collection of Excel and database projects demonstrating analytical and technical skills.  
-👉 [View Projects](https://github.com/jacksoncharolette5-ship-it/supporting-projects)
+[GitHub Profile] (https://github.com/jacksoncharolette5-ship-it)
 
 ---
 
 ## 🎓 Education
-**BBA in Computer Science**  
+**BBA in Computer Information systems**  
 Central Texas A&M University
 (current)
 ---
