@@ -3,6 +3,7 @@
 Software test engineer intern | CS Student 
 
 Currently learning and bulding towards full stack development 
+
 Im a computer science student At texas A&M university-Central texas bridging the gap between technology and real world buisness applications. Currently working in Live, Virtual, and Constructive (LVC) simuation enviroments as a Software test Engineer while building full stack platforms for beauty industry small buisness owners. 
 I am commited to documenting my journey form QA fundamentals to full stack development.
 
